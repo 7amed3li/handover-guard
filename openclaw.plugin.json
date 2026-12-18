@@ -1,0 +1,16 @@
+{
+  "id": "handover-guard",
+  "name": "Handover Guard",
+  "description": "Audit a client website before handover and diff each run against the previous one to catch regressions.",
+  "categories": ["developer-tools"],
+  "contracts": {
+    "tools": ["handover_guard"]
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

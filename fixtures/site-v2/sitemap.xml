@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Demo sitemap: saray-table.example is a fictional domain. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://saray-table.example/</loc></url>
+  <url><loc>https://saray-table.example/tr/</loc></url>
+  <url><loc>https://saray-table.example/ar/</loc></url>
+  <url><loc>https://saray-table.example/menu.html</loc></url>
+</urlset>

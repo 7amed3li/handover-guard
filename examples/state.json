@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "sites": {
+    "http://127.0.0.1:4173/": {
+      "runs": [
+        {
+          "timestamp": "2026-12-17T08:16:17.197Z",
+          "label": "saray-table",
+          "score": 44,
+          "checks": [
+            {
+              "id": "homepage",
+              "status": "pass"
+            },
+            {
+              "id": "title",
+              "status": "pass"
+            },
+            {
+              "id": "meta-description",
+              "status": "fail"
+            },
+            {
+              "id": "hreflang",
+              "status": "fail"
+            },
+            {
+              "id": "internal-links",
+              "status": "fail"
+            },
+            {
+              "id": "contact-cta",
+              "status": "fail"
+            },
+            {
+              "id": "analytics",
+              "status": "warn"
+            },
+            {
+              "id": "sitemap",
+              "status": "warn"
+            },
+            {
+              "id": "robots",
+              "status": "pass"
+            },
+            {
+              "id": "image-alt",
+              "status": "warn"
+            },
+            {
+              "id": "footer",
+              "status": "warn"
+            },
+            {
+              "id": "html-lang",
+              "status": "pass"
+            }
+          ]
+        },
+        {
+          "timestamp": "2026-12-17T08:16:17.962Z",
+          "label": "saray-table",
+          "score": 100,
+          "checks": [
+            {
+              "id": "homepage",
+              "status": "pass"
+            },
+            {
+              "id": "title",
+              "status": "pass"
+            },
+            {
+              "id": "meta-description",
+              "status": "pass"
+            },
+            {
+              "id": "hreflang",
+              "status": "pass"
+            },
+            {
+              "id": "internal-links",
+              "status": "pass"
+            },
+            {
+              "id": "contact-cta",
+              "status": "pass"
+            },
+            {
+              "id": "analytics",
+              "status": "pass"
+            },
+            {
+              "id": "sitemap",
+              "status": "pass"
+            },
+            {
+              "id": "robots",
+              "status": "pass"
+            },
+            {
+              "id": "image-alt",
+              "status": "pass"
+            },
+            {
+              "id": "footer",
+              "status": "pass"
+            },
+            {
+              "id": "html-lang",
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
